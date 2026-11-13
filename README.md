@@ -2,7 +2,9 @@
 
 M11 studies a preregistered memory intervention inside Claude Code with one pinned model, on fresh original hidden-test tasks, retaining the estimated cost of every attempt, then studies the treatments along sequential feature chains. Openbench already supplies harness comparisons; M11's contribution is the controlled intervention and its separate longitudinal experiment. Codex is an optional secondary system comparison and may remain unrun. Status: not yet measured.
 
-Source construction is in progress under a delegated ruling that permits private Dirty construction with P0 pending. Runtime is unverified; the instrument must not run, admit independent data or claim acceptance until independent P0 passes. The format documents were accepted during the earlier preparation phase; this does not establish instrument acceptance. See the private OUTER `../planning/promoted/PLAN-M11-v1.md` and `../DEFERRED-VALIDATION.md`. No remote/publication is configured.
+The 2026-11-13 SoftwareFactory conversion allows one offline local journey: `python -m m11 status`, `python -m m11 demo --offline`, and `MetadataStore` reload covered by `tests/test_sfconv_journey.py`. That journey is not instrument acceptance. Continuation facts live in the private OUTER `../agentops/CURRENT.md`. P0 remains pending.
+
+Source construction remains under a delegated ruling that permits private construction with P0 pending. The instrument must not admit independent data or claim scientific acceptance until independent P0 passes. The format documents were accepted during the earlier preparation phase; this does not establish instrument acceptance. See the private OUTER `../planning/promoted/PLAN-M11-v1.md` and `../DEFERRED-VALIDATION.md`. No remote/publication is configured.
 
 The integrated format specifications are:
 
